@@ -15,3 +15,8 @@
 - Fan travel: "trenes barcelona madrid" (9,900, KD 28, CPC 0.58) -> travel block on tickets page.
 - Lineups ("alineaciones", 74k-110k): only worth a match-day page; Google's own match panel likely dominates. Check the SERP first.
 - Ignore Espanyol and Atlético pairings in the export: off-topic for this site.
+
+## News section
+- Cards render from `news-data.js` (one list per language, newest first) via `news.js`; each story needs one page per language: `news/`, `es/news/`, `fr/news/`, `ar/news/`.
+- The ES/FR/AR folders load their OWN `style.css`, so any new CSS (e.g. `.news-card`, `.article`) must be added to all four stylesheets, otherwise the cards show as plain text.
+- Add each new story to `sitemap.xml` (4 URLs) and to the `<noscript>` list in each `news.html`.
