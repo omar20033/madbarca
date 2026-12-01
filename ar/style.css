@@ -1118,3 +1118,14 @@ html[dir="rtl"] .kick-table td.t{ direction:ltr; unicode-bidi:plaintext; }
 html[dir="rtl"] .news-card h3{ font-size:22px; line-height:1.5; }
 html[dir="rtl"] .news-card p{ line-height:1.8; }
 html[dir="rtl"] .news-date, html[dir="rtl"] .news-tag{ line-height:1.6; }
+
+/* ---- next-match odds cards (next-odds.js) ---- */
+.no-grid{ display:grid; grid-template-columns:repeat(auto-fit, minmax(320px, 1fr)); gap:20px; max-width:1000px; margin:0 auto; }
+.no-card{ border:1px solid var(--line); background:var(--bg-raised, transparent); padding:22px; border-top:3px solid var(--madrid); }
+.no-card.barca{ border-top-color:var(--barca-blue-lt); }
+.no-eyebrow{ font-family:var(--mono); font-size:11px; letter-spacing:.1em; text-transform:uppercase; color:var(--muted-2); margin:0; }
+.no-title{ font-family:var(--display); font-weight:400; font-size:clamp(24px,3.6vw,32px); line-height:1.15; margin:8px 0 6px; }
+.no-when{ color:var(--muted-2); font-size:14px; margin:0 0 16px; }
+.no-empty{ color:var(--muted-2); margin:14px 0 4px; }
+html[dir="rtl"] .no-title{ line-height:1.5; }
+.next-odds .odds-foot, .next-odds .odds-note{ max-width:1000px; margin-left:auto; margin-right:auto; }

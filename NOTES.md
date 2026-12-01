@@ -23,3 +23,8 @@
 
 ## Title odds (odds.html, all languages)
 - `odds-outright.js` shows La Liga and Champions League winner odds for Barcelona and Real Madrid, live from Polymarket (event slugs `ligaSlug` / `uclSlug` in `odds-config.js`). It falls back to a Polymarket search if a slug stops working, and hides itself if no prices load.
+
+## Next-match odds (odds.html and the home pages, all languages) — fully automatic
+- `next-odds.js` searches Polymarket for each club's upcoming single-match events (slug ends in the match date), skips finished ones (kick-off + 3 h, or match day over) and shows the earliest left. Nothing to update by hand; when a match ends the card moves on at the next refresh (every minute).
+- If Polymarket has not opened a market for the next game yet, the card says so and fills in later by itself.
+- `odds-page.js` and `odds.js` (old single-Clásico widgets) were removed. The title-odds block (`odds-outright.js`) is separate.
