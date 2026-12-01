@@ -20,3 +20,6 @@
 - Cards render from `news-data.js` (one list per language, newest first) via `news.js`; each story needs one page per language: `news/`, `es/news/`, `fr/news/`, `ar/news/`.
 - The ES/FR/AR folders load their OWN `style.css`, so any new CSS (e.g. `.news-card`, `.article`) must be added to all four stylesheets, otherwise the cards show as plain text.
 - Add each new story to `sitemap.xml` (4 URLs) and to the `<noscript>` list in each `news.html`.
+
+## Title odds (odds.html, all languages)
+- `odds-outright.js` shows La Liga and Champions League winner odds for Barcelona and Real Madrid, live from Polymarket (event slugs `ligaSlug` / `uclSlug` in `odds-config.js`). It falls back to a Polymarket search if a slug stops working, and hides itself if no prices load.
