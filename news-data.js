@@ -4,6 +4,48 @@
 window.NEWS_I18N = {
   "en": [
     {
+      "slug": "barcelona-beat-atletico-yamal-raphinha-dec-2026",
+      "title": "Raphinha and Yamal send Barcelona six points clear with a 2–1 win over Atlético",
+      "date": "2026-12-04",
+      "tag": "Match report",
+      "summary": "Barcelona beat Atlético at the Camp Nou on Wednesday night, but Lamine Yamal went off with a hamstring problem."
+    },
+    {
+      "slug": "yamal-hamstring-injury-out-until-january-dec-2026",
+      "title": "Yamal ruled out for the rest of 2026 with a hamstring injury",
+      "date": "2026-12-04",
+      "tag": "Team news",
+      "summary": "Barcelona say the winger has a mild right hamstring injury and should be back in training after the festive break."
+    },
+    {
+      "slug": "real-madrid-4-0-real-sociedad-dec-2026",
+      "title": "Real Madrid bounce back with a 4–0 win at Real Sociedad and move up to second",
+      "date": "2026-12-04",
+      "tag": "Match report",
+      "summary": "Arda Güler scored a free-kick and set up two more as Madrid answered the Alavés defeat without the suspended Bellingham."
+    },
+    {
+      "slug": "barcelona-celta-vigo-5-december-2026",
+      "title": "Barcelona host Celta Vigo on Saturday night without Yamal",
+      "date": "2026-12-04",
+      "tag": "Preview",
+      "summary": "Flick’s side go for an eighth straight win in all competitions, three days before Manchester City visit the Camp Nou."
+    },
+    {
+      "slug": "barcelona-manchester-city-champions-league-8-december-2026",
+      "title": "Barcelona welcome Manchester City to the Camp Nou in the Champions League on Tuesday",
+      "date": "2026-12-04",
+      "tag": "Preview",
+      "summary": "Barcelona face City at home on 8 December with Yamal out injured, three days after Celta Vigo."
+    },
+    {
+      "slug": "madrid-clubs-week-ahead-6-9-december-2026",
+      "title": "Week ahead: Real Madrid at Athletic and Arsenal, Atlético host Betis then visit Stuttgart",
+      "date": "2026-12-04",
+      "tag": "Preview",
+      "summary": "Sunday’s La Liga games and Wednesday’s Champions League ties for Madrid’s two clubs, with Barcelona six points clear."
+    },
+    {
       "slug": "barcelona-atletico-madrid-2-december-2026",
       "title": "Barcelona host Atlético Madrid on Wednesday as La Liga’s top two meet again",
       "date": "2026-11-30",
@@ -89,6 +131,48 @@ window.NEWS_I18N = {
     }
   ],
   "es": [
+    {
+      "slug": "barcelona-beat-atletico-yamal-raphinha-dec-2026",
+      "title": "Raphinha y Yamal ponen al Barcelona a seis puntos con un 2-1 al Atlético",
+      "date": "2026-12-04",
+      "tag": "Crónica",
+      "summary": "El Barcelona ganó al Atlético en el Camp Nou el miércoles, pero Lamine Yamal se retiró con molestias en el isquiotibial."
+    },
+    {
+      "slug": "yamal-hamstring-injury-out-until-january-dec-2026",
+      "title": "Yamal se pierde el resto de 2026 por una lesión en el isquiotibial",
+      "date": "2026-12-04",
+      "tag": "Novedades del equipo",
+      "summary": "El Barcelona informa de una lesión leve en el isquiotibial derecho y prevé que vuelva a entrenar tras las vacaciones navideñas."
+    },
+    {
+      "slug": "real-madrid-4-0-real-sociedad-dec-2026",
+      "title": "El Real Madrid reacciona con un 4-0 en la Real Sociedad y es segundo",
+      "date": "2026-12-04",
+      "tag": "Crónica",
+      "summary": "Arda Güler marcó de falta directa y asistió en otros dos goles; el Madrid respondió a la derrota ante el Alavés sin el sancionado Bellingham."
+    },
+    {
+      "slug": "barcelona-celta-vigo-5-december-2026",
+      "title": "El Barcelona recibe al Celta el sábado por la noche sin Yamal",
+      "date": "2026-12-04",
+      "tag": "Previa",
+      "summary": "El equipo de Flick busca su octava victoria seguida en todas las competiciones, tres días antes de recibir al Manchester City."
+    },
+    {
+      "slug": "barcelona-manchester-city-champions-league-8-december-2026",
+      "title": "El Barcelona recibe al Manchester City en el Camp Nou el martes en la Champions",
+      "date": "2026-12-04",
+      "tag": "Previa",
+      "summary": "El Barcelona recibe al City el 8 de diciembre con Yamal lesionado, tres días después del partido contra el Celta."
+    },
+    {
+      "slug": "madrid-clubs-week-ahead-6-9-december-2026",
+      "title": "La semana: el Real Madrid visita al Athletic y al Arsenal; el Atlético recibe al Betis y viaja a Stuttgart",
+      "date": "2026-12-04",
+      "tag": "Previa",
+      "summary": "Los partidos de LaLiga del domingo y las eliminatorias de Champions del miércoles de los dos equipos madrileños, con el Barcelona seis puntos por delante."
+    },
     {
       "slug": "barcelona-atletico-madrid-2-december-2026",
       "title": "El Barcelona recibe al Atlético el miércoles en un duelo entre los dos primeros de LaLiga",
@@ -176,6 +260,48 @@ window.NEWS_I18N = {
   ],
   "ar": [
     {
+      "slug": "barcelona-beat-atletico-yamal-raphinha-dec-2026",
+      "title": "رافينيا ويامال يمنحان برشلونة فارق ست نقاط بالفوز 2-1 على أتلتيكو",
+      "date": "2026-12-04",
+      "tag": "تقرير المباراة",
+      "summary": "فاز برشلونة على أتلتيكو في كامب نو مساء الأربعاء، لكن لامين يامال خرج مصابًا في أوتار الركبة."
+    },
+    {
+      "slug": "yamal-hamstring-injury-out-until-january-dec-2026",
+      "title": "يامال يغيب حتى نهاية 2026 بسبب إصابة في أوتار الركبة",
+      "date": "2026-12-04",
+      "tag": "أخبار الفريق",
+      "summary": "أعلن برشلونة أن الجناح يعاني إصابة طفيفة في أوتار الركبة اليمنى، ومن المتوقع أن يعود إلى التدريبات بعد عطلة الأعياد."
+    },
+    {
+      "slug": "real-madrid-4-0-real-sociedad-dec-2026",
+      "title": "ريال مدريد يعوّض بالفوز 4-0 على ريال سوسييداد ويرتقي إلى المركز الثاني",
+      "date": "2026-12-04",
+      "tag": "تقرير المباراة",
+      "summary": "سجّل أردا غولر من ركلة حرة وصنع هدفين آخرين، ورد مدريد على خسارة ألافيس في غياب بيلينغهام للإيقاف."
+    },
+    {
+      "slug": "barcelona-celta-vigo-5-december-2026",
+      "title": "برشلونة يستضيف سيلتا فيغو مساء السبت من دون يامال",
+      "date": "2026-12-04",
+      "tag": "معاينة",
+      "summary": "يسعى فريق فليك إلى فوزه الثامن تواليًا في جميع البطولات، قبل ثلاثة أيام من استقبال مانشستر سيتي."
+    },
+    {
+      "slug": "barcelona-manchester-city-champions-league-8-december-2026",
+      "title": "برشلونة يستقبل مانشستر سيتي في كامب نو الثلاثاء في دوري أبطال أوروبا",
+      "date": "2026-12-04",
+      "tag": "معاينة",
+      "summary": "يواجه برشلونة سيتي على أرضه في 8 ديسمبر في غياب يامال المصاب، بعد ثلاثة أيام من مباراة سيلتا فيغو."
+    },
+    {
+      "slug": "madrid-clubs-week-ahead-6-9-december-2026",
+      "title": "أسبوع حافل: ريال مدريد أمام أتلتيك بلباو وأرسنال، وأتلتيكو يستضيف بيتيس ثم يزور شتوتغارت",
+      "date": "2026-12-04",
+      "tag": "معاينة",
+      "summary": "مباريات الدوري يوم الأحد ومواجهات دوري الأبطال يوم الأربعاء للناديين المدريديين، وبرشلونة في الصدارة بفارق ست نقاط."
+    },
+    {
       "slug": "barcelona-atletico-madrid-2-december-2026",
       "title": "برشلونة يستضيف أتلتيكو مدريد الأربعاء في مواجهة بين المتصدر والوصيف",
       "date": "2026-11-30",
@@ -261,6 +387,48 @@ window.NEWS_I18N = {
     }
   ],
   "fr": [
+    {
+      "slug": "barcelona-beat-atletico-yamal-raphinha-dec-2026",
+      "title": "Raphinha et Yamal propulsent Barcelone à six points avec un 2-1 contre l’Atlético",
+      "date": "2026-12-04",
+      "tag": "Compte rendu",
+      "summary": "Barcelone a battu l’Atlético au Camp Nou mercredi soir, mais Lamine Yamal est sorti sur une alerte aux ischio-jambiers."
+    },
+    {
+      "slug": "yamal-hamstring-injury-out-until-january-dec-2026",
+      "title": "Yamal out jusqu’à la fin de 2026 sur blessure aux ischio-jambiers",
+      "date": "2026-12-04",
+      "tag": "Infos équipe",
+      "summary": "Barcelone annonce une blessure légère aux ischio-jambiers droits et prévoit son retour à l’entraînement après la trêve des fêtes."
+    },
+    {
+      "slug": "real-madrid-4-0-real-sociedad-dec-2026",
+      "title": "Le Real Madrid se relance avec un 4-0 chez la Real Sociedad et remonte à la deuxième place",
+      "date": "2026-12-04",
+      "tag": "Compte rendu",
+      "summary": "Arda Güler a marqué sur coup franc et délivré deux passes décisives : Madrid répond à sa défaite contre Alavés sans Bellingham, suspendu."
+    },
+    {
+      "slug": "barcelona-celta-vigo-5-december-2026",
+      "title": "Barcelone reçoit le Celta Vigo samedi soir sans Yamal",
+      "date": "2026-12-04",
+      "tag": "Avant-match",
+      "summary": "L’équipe de Flick vise une huitième victoire de suite toutes compétitions confondues, trois jours avant la venue de Manchester City."
+    },
+    {
+      "slug": "barcelona-manchester-city-champions-league-8-december-2026",
+      "title": "Barcelone reçoit Manchester City au Camp Nou mardi en Ligue des champions",
+      "date": "2026-12-04",
+      "tag": "Avant-match",
+      "summary": "Barcelone affronte City à domicile le 8 décembre, avec Yamal blessé, trois jours après le Celta Vigo."
+    },
+    {
+      "slug": "madrid-clubs-week-ahead-6-9-december-2026",
+      "title": "La semaine à venir : le Real Madrid à l’Athletic puis à Arsenal, l’Atlético reçoit le Betis avant Stuttgart",
+      "date": "2026-12-04",
+      "tag": "Avant-match",
+      "summary": "Les matchs de Liga de dimanche et ceux de Ligue des champions de mercredi pour les deux clubs madrilènes, avec Barcelone six points devant."
+    },
     {
       "slug": "barcelona-atletico-madrid-2-december-2026",
       "title": "Barcelone reçoit l’Atlético mercredi : les deux premiers de Liga face à face",
